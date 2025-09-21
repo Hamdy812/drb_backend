@@ -4,10 +4,8 @@ exports.addtravel = async (req, res) => {
   try {
     const { startLocation, endLocation, distance, estimatedTime } = req.body;
 
-    // دور على درايفر متاح
     let driver = await Driver.findOne({ availability: true });
 
-    // أنشئ الرحلة
     const newtravel = new Travel({
       startLocation,
       endLocation,

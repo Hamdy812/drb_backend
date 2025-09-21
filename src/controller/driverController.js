@@ -1,4 +1,3 @@
-const { find } = require('../../../frist-project.node.js/models/doc');
 const Driver=require('../model/driver')
 const Travel=require('../model/travel')
 
