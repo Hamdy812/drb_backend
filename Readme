@@ -1,0 +1,13 @@
+# 🚖 Drb Backend
+
+Backend project for managing drivers, routes, and travels using **Node.js**, **Express**, and **MongoDB (Mongoose)**.
+
+---
+firstly: i used mongo db so you have to make an .env file to use it 
+
+## ⚙️ Setup Instructions
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Hamdy812/drb_backend.git
+   cd drb_backend
